@@ -1,0 +1,201 @@
+CustomerID,Age,Gender,Annual Income (k$),Spending Score (1-100),Cluster,Segment
+1,59.0,Male,27.0,19.0,1,Budget Savers
+2,35.0,Female,21.0,23.0,1,Budget Savers
+3,28.0,Male,29.0,76.0,2,Enthusiastic Young Shoppers
+4,44.0,Female,65.0,45.0,4,Mainstream Shoppers
+5,29.0,Female,79.0,23.0,0,Careful Wealthy
+6,52.0,Female,91.0,19.0,0,Careful Wealthy
+7,49.0,Female,69.0,33.0,4,Mainstream Shoppers
+8,18.0,Male,29.0,64.0,2,Enthusiastic Young Shoppers
+9,28.0,Male,27.0,59.0,2,Enthusiastic Young Shoppers
+10,39.0,Male,80.0,21.0,0,Careful Wealthy
+11,38.0,Male,74.0,16.0,0,Careful Wealthy
+12,30.0,Female,22.0,79.0,2,Enthusiastic Young Shoppers
+13,29.0,Female,32.0,74.0,2,Enthusiastic Young Shoppers
+14,31.0,Female,53.0,55.0,4,Mainstream Shoppers
+15,36.0,Female,53.0,49.0,4,Mainstream Shoppers
+16,53.0,Female,61.0,52.0,4,Mainstream Shoppers
+17,24.0,Female,85.0,81.0,3,Premium Spenders
+18,31.0,Male,33.0,70.0,2,Enthusiastic Young Shoppers
+19,35.0,Male,80.0,69.0,3,Premium Spenders
+20,66.0,Female,30.0,14.0,1,Budget Savers
+21,32.0,Female,31.0,9.0,1,Budget Savers
+22,27.0,Male,26.0,63.0,2,Enthusiastic Young Shoppers
+23,50.0,Female,34.0,4.0,1,Budget Savers
+24,40.0,Female,58.0,63.0,4,Mainstream Shoppers
+25,24.0,Male,20.0,77.0,2,Enthusiastic Young Shoppers
+26,28.0,Male,87.0,75.0,3,Premium Spenders
+27,23.0,Female,32.0,89.0,2,Enthusiastic Young Shoppers
+28,28.0,Female,34.0,83.0,2,Enthusiastic Young Shoppers
+29,54.0,Male,81.0,4.0,0,Careful Wealthy
+30,27.0,Female,25.0,72.0,2,Enthusiastic Young Shoppers
+31,33.0,Male,31.0,10.0,1,Budget Savers
+32,44.0,Female,90.0,23.0,0,Careful Wealthy
+33,33.0,Male,79.0,7.0,0,Careful Wealthy
+34,29.0,Female,73.0,27.0,0,Careful Wealthy
+35,35.0,Male,81.0,28.0,0,Careful Wealthy
+36,39.0,Male,62.0,55.0,4,Mainstream Shoppers
+37,52.0,Female,98.0,19.0,0,Careful Wealthy
+38,39.0,Male,38.0,30.0,1,Budget Savers
+39,44.0,Male,40.0,18.0,1,Budget Savers
+40,25.0,Male,94.0,19.0,0,Careful Wealthy
+41,42.0,Female,59.0,43.0,4,Mainstream Shoppers
+42,45.0,Female,69.0,52.0,4,Mainstream Shoppers
+43,44.0,Female,91.0,30.0,0,Careful Wealthy
+44,28.0,Male,25.0,60.0,2,Enthusiastic Young Shoppers
+45,46.0,Male,39.0,24.0,1,Budget Savers
+46,26.0,Male,35.0,67.0,2,Enthusiastic Young Shoppers
+47,56.0,Female,46.0,49.0,4,Mainstream Shoppers
+48,29.0,Female,26.0,73.0,2,Enthusiastic Young Shoppers
+49,39.0,Female,94.0,33.0,0,Careful Wealthy
+50,32.0,Female,51.0,54.0,4,Mainstream Shoppers
+51,41.0,Male,52.0,37.0,4,Mainstream Shoppers
+52,46.0,Female,46.0,57.0,4,Mainstream Shoppers
+53,44.0,Female,70.0,57.0,4,Mainstream Shoppers
+54,41.0,Male,19.0,16.0,1,Budget Savers
+55,23.0,Male,31.0,62.0,2,Enthusiastic Young Shoppers
+56,37.0,Male,90.0,20.0,0,Careful Wealthy
+57,44.0,Male,86.0,8.0,0,Careful Wealthy
+58,43.0,Male,59.0,52.0,4,Mainstream Shoppers
+59,37.0,Female,88.0,3.0,0,Careful Wealthy
+60,34.0,Female,95.0,73.0,3,Premium Spenders
+61,35.0,Male,53.0,44.0,4,Mainstream Shoppers
+62,42.0,Male,19.0,35.0,1,Budget Savers
+63,39.0,Female,28.0,12.0,1,Budget Savers
+64,45.0,Female,43.0,21.0,1,Budget Savers
+65,22.0,Female,38.0,66.0,2,Enthusiastic Young Shoppers
+66,21.0,Male,30.0,79.0,2,Enthusiastic Young Shoppers
+67,20.0,Female,90.0,99.0,3,Premium Spenders
+68,51.0,Male,64.0,52.0,4,Mainstream Shoppers
+69,38.0,Male,27.0,13.0,1,Budget Savers
+70,38.0,Female,29.0,40.0,1,Budget Savers
+71,31.0,Female,19.0,17.0,1,Budget Savers
+72,61.0,Female,54.0,50.0,4,Mainstream Shoppers
+73,45.0,Female,90.0,8.0,0,Careful Wealthy
+74,20.0,Female,98.0,82.0,3,Premium Spenders
+75,39.0,Male,102.0,16.0,0,Careful Wealthy
+76,61.0,Male,63.0,42.0,4,Mainstream Shoppers
+77,26.0,Male,18.0,71.0,2,Enthusiastic Young Shoppers
+78,32.0,Male,64.0,43.0,4,Mainstream Shoppers
+79,33.0,Female,41.0,53.0,4,Mainstream Shoppers
+80,46.0,Male,61.0,50.0,4,Mainstream Shoppers
+81,35.0,Female,91.0,84.0,3,Premium Spenders
+82,39.0,Female,56.0,32.0,4,Mainstream Shoppers
+83,41.0,Female,57.0,55.0,4,Mainstream Shoppers
+84,50.0,Male,54.0,57.0,4,Mainstream Shoppers
+85,35.0,Female,87.0,19.0,0,Careful Wealthy
+86,31.0,Female,26.0,74.0,2,Enthusiastic Young Shoppers
+87,26.0,Female,55.0,44.0,4,Mainstream Shoppers
+88,22.0,Female,89.0,85.0,3,Premium Spenders
+89,40.0,Female,91.0,10.0,0,Careful Wealthy
+90,46.0,Female,22.0,20.0,1,Budget Savers
+91,30.0,Male,55.0,62.0,4,Mainstream Shoppers
+92,26.0,Female,25.0,77.0,2,Enthusiastic Young Shoppers
+93,18.0,Male,91.0,85.0,3,Premium Spenders
+94,42.0,Female,94.0,8.0,0,Careful Wealthy
+95,30.0,Female,91.0,99.0,3,Premium Spenders
+96,37.0,Female,60.0,57.0,4,Mainstream Shoppers
+97,34.0,Male,77.0,14.0,0,Careful Wealthy
+98,39.0,Male,87.0,24.0,0,Careful Wealthy
+99,35.0,Female,83.0,87.0,3,Premium Spenders
+100,29.0,Male,83.0,10.0,0,Careful Wealthy
+101,57.0,Male,22.0,15.0,1,Budget Savers
+102,23.0,Male,26.0,87.0,2,Enthusiastic Young Shoppers
+103,45.0,Male,57.0,52.0,4,Mainstream Shoppers
+104,37.0,Female,86.0,82.0,3,Premium Spenders
+105,29.0,Female,23.0,72.0,2,Enthusiastic Young Shoppers
+106,42.0,Male,40.0,8.0,1,Budget Savers
+107,30.0,Male,53.0,40.0,4,Mainstream Shoppers
+108,31.0,Male,82.0,91.0,3,Premium Spenders
+109,27.0,Male,34.0,71.0,2,Enthusiastic Young Shoppers
+110,41.0,Male,49.0,58.0,4,Mainstream Shoppers
+111,27.0,Female,33.0,79.0,2,Enthusiastic Young Shoppers
+112,30.0,Male,100.0,93.0,3,Premium Spenders
+113,51.0,Male,25.0,19.0,1,Budget Savers
+114,40.0,Male,39.0,22.0,1,Budget Savers
+115,35.0,Male,29.0,28.0,1,Budget Savers
+116,45.0,Male,85.0,12.0,0,Careful Wealthy
+117,68.0,Male,34.0,59.0,2,Enthusiastic Young Shoppers
+118,33.0,Female,87.0,91.0,3,Premium Spenders
+119,55.0,Male,35.0,13.0,1,Budget Savers
+120,26.0,Female,25.0,21.0,1,Budget Savers
+121,43.0,Female,20.0,14.0,1,Budget Savers
+122,58.0,Male,52.0,51.0,4,Mainstream Shoppers
+123,33.0,Male,83.0,83.0,3,Premium Spenders
+124,23.0,Female,98.0,76.0,3,Premium Spenders
+125,35.0,Female,92.0,74.0,3,Premium Spenders
+126,59.0,Male,67.0,52.0,4,Mainstream Shoppers
+127,60.0,Male,86.0,1.0,0,Careful Wealthy
+128,33.0,Male,72.0,79.0,3,Premium Spenders
+129,50.0,Female,89.0,24.0,0,Careful Wealthy
+130,30.0,Female,30.0,81.0,2,Enthusiastic Young Shoppers
+131,24.0,Male,22.0,70.0,2,Enthusiastic Young Shoppers
+132,29.0,Male,53.0,42.0,4,Mainstream Shoppers
+133,37.0,Female,87.0,15.0,0,Careful Wealthy
+134,40.0,Male,47.0,53.0,4,Mainstream Shoppers
+135,46.0,Female,95.0,85.0,3,Premium Spenders
+136,25.0,Female,32.0,82.0,2,Enthusiastic Young Shoppers
+137,31.0,Male,85.0,98.0,3,Premium Spenders
+138,23.0,Male,28.0,79.0,2,Enthusiastic Young Shoppers
+139,26.0,Male,92.0,5.0,0,Careful Wealthy
+140,46.0,Female,69.0,59.0,4,Mainstream Shoppers
+141,33.0,Male,92.0,73.0,3,Premium Spenders
+142,27.0,Male,75.0,75.0,3,Premium Spenders
+143,45.0,Male,56.0,53.0,4,Mainstream Shoppers
+144,47.0,Male,93.0,19.0,0,Careful Wealthy
+145,36.0,Female,31.0,21.0,1,Budget Savers
+146,23.0,Male,24.0,62.0,2,Enthusiastic Young Shoppers
+147,44.0,Female,23.0,31.0,1,Budget Savers
+148,46.0,Female,101.0,11.0,0,Careful Wealthy
+149,42.0,Female,62.0,49.0,4,Mainstream Shoppers
+150,34.0,Male,51.0,62.0,4,Mainstream Shoppers
+151,48.0,Female,25.0,20.0,1,Budget Savers
+152,28.0,Female,26.0,66.0,2,Enthusiastic Young Shoppers
+153,44.0,Male,33.0,3.0,1,Budget Savers
+154,54.0,Female,22.0,25.0,1,Budget Savers
+155,24.0,Female,33.0,67.0,2,Enthusiastic Young Shoppers
+156,30.0,Male,30.0,72.0,2,Enthusiastic Young Shoppers
+157,48.0,Female,84.0,19.0,0,Careful Wealthy
+158,36.0,Female,28.0,17.0,1,Budget Savers
+159,28.0,Female,78.0,79.0,3,Premium Spenders
+160,40.0,Female,100.0,75.0,3,Premium Spenders
+161,46.0,Male,106.0,7.0,0,Careful Wealthy
+162,35.0,Female,19.0,79.0,2,Enthusiastic Young Shoppers
+163,26.0,Male,42.0,61.0,2,Enthusiastic Young Shoppers
+164,45.0,Female,61.0,62.0,4,Mainstream Shoppers
+165,48.0,Female,66.0,5.0,0,Careful Wealthy
+166,26.0,Male,33.0,79.0,2,Enthusiastic Young Shoppers
+167,46.0,Male,37.0,18.0,1,Budget Savers
+168,42.0,Male,98.0,83.0,3,Premium Spenders
+169,22.0,Male,32.0,69.0,2,Enthusiastic Young Shoppers
+170,50.0,Male,29.0,31.0,1,Budget Savers
+171,31.0,Male,29.0,72.0,2,Enthusiastic Young Shoppers
+172,35.0,Male,30.0,22.0,1,Budget Savers
+173,45.0,Male,36.0,11.0,1,Budget Savers
+174,25.0,Female,30.0,75.0,2,Enthusiastic Young Shoppers
+175,52.0,Female,80.0,13.0,0,Careful Wealthy
+176,32.0,Female,92.0,97.0,3,Premium Spenders
+177,32.0,Male,56.0,45.0,4,Mainstream Shoppers
+178,46.0,Female,43.0,45.0,4,Mainstream Shoppers
+179,52.0,Female,18.0,13.0,1,Budget Savers
+180,40.0,Male,23.0,27.0,1,Budget Savers
+181,29.0,Male,79.0,91.0,3,Premium Spenders
+182,37.0,Female,75.0,87.0,3,Premium Spenders
+183,31.0,Male,85.0,83.0,3,Premium Spenders
+184,24.0,Female,103.0,78.0,3,Premium Spenders
+185,37.0,Female,96.0,80.0,3,Premium Spenders
+186,40.0,Male,52.0,57.0,4,Mainstream Shoppers
+187,25.0,Male,16.0,72.0,2,Enthusiastic Young Shoppers
+188,18.0,Female,81.0,15.0,0,Careful Wealthy
+189,25.0,Female,34.0,73.0,2,Enthusiastic Young Shoppers
+190,22.0,Male,83.0,85.0,3,Premium Spenders
+191,35.0,Female,27.0,15.0,1,Budget Savers
+192,29.0,Female,100.0,83.0,3,Premium Spenders
+193,36.0,Female,87.0,85.0,3,Premium Spenders
+194,48.0,Female,85.0,32.0,0,Careful Wealthy
+195,34.0,Male,27.0,16.0,1,Budget Savers
+196,24.0,Male,80.0,82.0,3,Premium Spenders
+197,35.0,Female,85.0,65.0,3,Premium Spenders
+198,30.0,Male,25.0,23.0,1,Budget Savers
+199,18.0,Female,76.0,80.0,3,Premium Spenders
+200,23.0,Female,29.0,75.0,2,Enthusiastic Young Shoppers

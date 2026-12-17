@@ -1,0 +1,28 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer Segmentation</title>
+<style>
+:root{--bg:#f5f7fa;--fg:#14213d;--mut:#5b6678;--card:#fff;--acc:#1b6ca8;--line:#d9dfe8}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1624;--fg:#e8edf5;--mut:#9aa6ba;--card:#18223a;--acc:#6db3e8;--line:#2a3652}}
+*{box-sizing:border-box}body{margin:0;font:16px/1.6 system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--fg)}
+main{max-width:960px;margin:auto;padding:32px 20px 64px}h1{font-size:2.2rem;margin:0 0 8px}h2{margin-top:40px;font-size:1.35rem}
+p,li{max-width:70ch}.mut{color:var(--mut)}.stats{display:flex;gap:16px;flex-wrap:wrap;margin:24px 0}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 20px}.stats b{display:block;font-size:1.6rem;color:var(--acc)}
+img{max-width:100%;background:#fff;border:1px solid var(--line);border-radius:8px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
+.t{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--card)}th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+a{color:var(--acc)}
+</style></head><body><main>
+<h1>Customer Segmentation</h1>
+<p class="mut">K-Means clustering groups 200 customers by annual income and spending score, so a business can plan offers for each group.</p>
+<div class="stats"><div><b>5</b>segments (k)</div><div><b>0.657</b>silhouette score</div><div><b>200</b>customers</div></div>
+<h2>Choosing the number of clusters</h2>
+<p>The elbow bends around k = 5, and the silhouette score is highest at k = 5, so five segments were used.</p>
+<img src="charts/elbow_silhouette.png" alt="Elbow and silhouette plots for k from 2 to 10">
+<h2>The segments</h2>
+<div class="grid"><img src="charts/clusters_income_spending.png" alt="Customers by income and spending, coloured by segment"><img src="charts/clusters_pca.png" alt="Clusters in PCA space"></div>
+<h2>Segment profiles</h2>
+<div class="t"><table><tr><th>Segment</th><th>Customers</th><th>Avg age</th><th>Avg income (k$)</th><th>Avg spending</th></tr><tr><td>Premium Spenders</td><td>38</td><td>30.4</td><td>88.0</td><td>82.9</td></tr><tr><td>Enthusiastic Young Shoppers</td><td>42</td><td>27.2</td><td>28.6</td><td>72.3</td></tr><tr><td>Mainstream Shoppers</td><td>43</td><td>42.2</td><td>56.7</td><td>50.6</td></tr><tr><td>Budget Savers</td><td>40</td><td>42.6</td><td>28.6</td><td>19.0</td></tr><tr><td>Careful Wealthy</td><td>37</td><td>40.7</td><td>86.9</td><td>15.9</td></tr></table></div>
+<h2>What each group could receive</h2><ul><li><strong>Premium Spenders</strong> Loyalty tiers and early access</li><li><strong>Careful Wealthy</strong> Value and quality messaging, personalised offers</li><li><strong>Enthusiastic Young Shoppers</strong> Discounts and trend items</li><li><strong>Mainstream Shoppers</strong> Regular promotions and bundles</li><li><strong>Budget Savers</strong> Low-cost essentials and clearance sales</li></ul>
+<h2>Limitations</h2>
+<ul><li>The data is self-created, so the groups are cleaner than real customers would be.</li><li>Only income and spending score were used.</li><li>K-Means assumes round, similar-sized clusters and is sensitive to outliers.</li><li>Segment names are interpretations, not proof of cause.</li></ul>
+<p class="mut">Built with Python, pandas, scikit-learn, matplotlib and seaborn. Source: see the repository README.</p>
+</main></body></html>

@@ -1,0 +1,79 @@
+{
+  "best_k": 5,
+  "silhouette": 0.657,
+  "k_values": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "inertia": [
+    236.8,
+    134.1,
+    63.9,
+    29.3,
+    26.9,
+    24.6,
+    22.4,
+    20.0,
+    18.2
+  ],
+  "silhouette_by_k": [
+    0.389,
+    0.506,
+    0.602,
+    0.657,
+    0.584,
+    0.522,
+    0.453,
+    0.395,
+    0.332
+  ],
+  "profiles": [
+    {
+      "Cluster": 0,
+      "Customers": 37,
+      "Avg_Age": 40.7,
+      "Avg_Income": 86.9,
+      "Avg_Spending": 15.9,
+      "Segment": "Careful Wealthy"
+    },
+    {
+      "Cluster": 1,
+      "Customers": 40,
+      "Avg_Age": 42.6,
+      "Avg_Income": 28.6,
+      "Avg_Spending": 19.0,
+      "Segment": "Budget Savers"
+    },
+    {
+      "Cluster": 2,
+      "Customers": 42,
+      "Avg_Age": 27.2,
+      "Avg_Income": 28.6,
+      "Avg_Spending": 72.3,
+      "Segment": "Enthusiastic Young Shoppers"
+    },
+    {
+      "Cluster": 3,
+      "Customers": 38,
+      "Avg_Age": 30.4,
+      "Avg_Income": 88.0,
+      "Avg_Spending": 82.9,
+      "Segment": "Premium Spenders"
+    },
+    {
+      "Cluster": 4,
+      "Customers": 43,
+      "Avg_Age": 42.2,
+      "Avg_Income": 56.7,
+      "Avg_Spending": 50.6,
+      "Segment": "Mainstream Shoppers"
+    }
+  ]
+}
